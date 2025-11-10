@@ -1,0 +1,60 @@
+{
+	"info": {
+		"_postman_id": "63381f2c-6802-44ab-9120-59e4bf3eefd5",
+		"name": "tugas-6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49565644",
+		"_collection_link": "https://lubisandreas6-649215.postman.co/workspace/Andreas-Lubis's-Workspace~c17fc515-37e9-41d0-83bb-3ef01c3025bc/collection/49565644-63381f2c-6802-44ab-9120-59e4bf3eefd5?action=share&source=collection_link&creator=49565644"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Andreas Lubis\",\r\n  \"email\": \"andreas@gmail.com\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
